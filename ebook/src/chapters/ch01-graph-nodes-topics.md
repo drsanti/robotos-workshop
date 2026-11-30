@@ -257,7 +257,7 @@ Middleware MW-01 uses a different topic (`/machine/01/sensor/imu`) on purpose: y
 
 ## Further reading
 
-- Contract detail: [`docs/p0-contract.md`](../../p0-contract.md)  
-- Instructor short notes (legacy): [`docs/theory/01-graph-topics.md`](../../theory/01-graph-topics.md)  
+- Contract detail: [`docs/p0-contract.md`](../reference/repository/docs/p0-contract.md)  
+- Instructor short notes (legacy): [`docs/theory/01-graph-topics.md`](../reference/repository/docs/theory/01-graph-topics.md)  
 - Next labs: [`labs/wh/wh-00-hello-graph`](../generated/wh/wh-00-hello-graph/index.md), [`labs/mw/mw-01-pub-sub`](../generated/mw/mw-01-pub-sub/index.md)  
 - Next chapter (planned): Twist & control ownership  

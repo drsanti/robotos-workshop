@@ -156,3 +156,39 @@ Host: Apple Silicon · `robotos-sim` `dbeed03` · staged `.app` (DMG `hdiutil` R
 | WH-05 `wall_follow.py --side right --target 0.7 --k 0.6` (~15 s) | **PASS** — status `follow`; R tracked ~0.60→0.71 toward target |
 
 Notes: HUD shows **x / z / yaw** (Y-up SoT). Windows pack rebuild deferred to Windows host.
+
+## 2026-11-15 windows-x64 — Y-up audit and local rebuild
+
+Source bases: robotos `4019352`, sim `4a7c475`, tools `05a9fb9`.
+Uncommitted documentation, adapter regression tests and Windows test-path fix
+are present. Rebuilt artifacts are staged locally; no commit/push or Pages
+publication was performed. Checksums: [Y-UP-20261115.json](Y-UP-20261115.json).
+
+| Check | Result |
+|-------|--------|
+| Sim frontend + Windows native release + MSI + NSIS | PASS; staged in `code/robotos-sim-v0.1.0-windows-x64` |
+| Y-up / warehouse / bicycle / drone frame checks | PASS, four check functions |
+| Native graph coordinate and Twist regression tests | PASS, two Rust tests |
+| Native UI | PASS; NATIVE / connected / External; HUD x=4.25, z=-3.00, yaw=90 degrees |
+| Spawn odom + scan using installed student wheel | PASS; x=4.25, y=3.00, z=0; R/F/L=0.60/4.00/3.00 |
+| WH-01 actual starter (`--vx .2 --seconds 2`) | PASS; 40 cmds + zero; odom y 3.000 -> 3.403, x=4.250 |
+| WH-05 actual starter (`--side right --target .7 --k .6`) | PASS, bounded 14 s; follow mode, R .60 -> .79 -> .76, turn correction changes sign; final zero |
+| Rust public SDK library | PASS release library test target builds (no unit tests defined); simulator/CLI/FFI also compile it |
+| Protocol envelope/schema tests | PASS, three Rust tests |
+| Legacy week-three bundles | Replaced Windows CLI/library and both Windows/macOS wheels; previous wheels lacked nine message modules; legacy installed venv refreshed |
+| CLI + FFI release rebuild | PASS; CLI embeds UI; copied into Windows student pack |
+| Rebuilt Windows wheel installed-message checks | PASS, four tests; all 21 proto modules included |
+| Python native SDK smoke | PASS, seven tests (pub/sub, callback, RPC, params, presence, action, record/replay) |
+| TypeScript SDK build + conformance/smoke | PASS, 21 tests; Windows temp path now uses OS temp directory |
+| Web SDK build | PASS |
+| Companion release with peer + local APIs | PASS; env/mesh/ready/sim/bridge/serial ports all HTTP 200 on isolated test port |
+| Interactive lessons build + tests | PASS, 27 tests; rebuilt dist copied to offline docs and local Pages checkout |
+| Windows and macOS wheel message inventory/import paths | PASS static archive audit, 21 modules each; Windows runtime tested above |
+| C++ SDK interop | NOT RUN; CMake cannot find Protobuf development headers/libraries on this host |
+| macOS runtime | Not rerun on Windows; retain 2026-11-10 Y-up smoke above |
+| Hardware/Twin runtime | Not tested with a physical board; sensor/body axes and firmware ABI remain unchanged |
+| Linux simulator | Remains deferred per class target (Windows + Mac) |
+
+Lessons preserve ROS-wire XY odom and Z yaw; HUD/layout use Y-up XZ.
+See [coordinate frames](../docs/coordinate-frames.md). Historical pre-Y-up
+entries above remain historical evidence, not current acceptance claims.

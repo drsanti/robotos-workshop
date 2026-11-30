@@ -11,7 +11,7 @@ second copy.
 |------|----------------|
 | **Bench (code / sim / board)** | VS Code + lab folder README next to the starters |
 | **Read / plan / review** | This ebook (`book/index.html`) |
-| **Class-day fast path** | [`SETUP.md`](../../SETUP.md) (must stay consistent with Ch.0) |
+| **Class-day fast path** | [`SETUP.md`](reference/repository/SETUP.md) (must stay consistent with Ch.0) |
 | **Student helpers** | `scripts/start-here`, `scripts/start-bridge`, `scripts/run` |
 
 ## Three tracks (all labs in this ebook)

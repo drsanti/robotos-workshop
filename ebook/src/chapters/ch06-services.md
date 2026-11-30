@@ -93,4 +93,4 @@ reply: 'hello robotos' (seq 1)
 ## Next
 
 - MW-03 actions  
-- Theory notes: [`docs/theory/08-services.md`](../../theory/08-services.md)  
+- Theory notes: [`docs/theory/08-services.md`](../reference/repository/docs/theory/08-services.md)  

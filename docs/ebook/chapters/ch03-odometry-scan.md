@@ -22,8 +22,8 @@ Driving blind (WH-01) proves the command path. Sensing proves the **feedback** p
 
 `robotos.nav.v1.Odometry` on `/robot/01/odom` carries:
 
-- **Pose** in the `odom` frame — position + orientation (quaternion)  
-- **Twist** — estimated velocity (useful later; WH-02 focuses on pose)
+- **Pose** of `base_link` expressed in parent `odom` — position + child-to-parent orientation (quaternion)  
+- **Twist** expressed in child `base_link` — estimated velocity (WH-02 focuses on pose)
 
 P0 warehouse odom is roughly **perfect integration** of applied commands (no wheel slip). That is still valuable: you learn message fields and closed-loop structure without fighting a noisy EKF on day one.
 
@@ -38,6 +38,13 @@ Orientation is a quaternion `(x, y, z, w)`. For planar yaw:
 \]
 
 The starter implements this in `yaw_from_quat` — you do not need full 3D attitude theory yet.
+
+This formula is for the legacy topic's Z-up message convention. The simulator's
+Y-up viewport does not change it. Rotating an orientation into another convention
+requires both parent and child basis changes; replacing quaternion.z with
+quaternion.y in this formula is not a general conversion. Scan angles/ranges and
+pose covariance have their own semantics and must not be relabeled as Vector3.
+
 
 ### 2.3 LaserScan P0 — three beams
 
@@ -130,3 +137,14 @@ x=0.41 y=0.00 yaw=0.00  R=2.50 F=1.80 L=2.50
 - WH-03 avoid-front (use `ranges[1]`)  
 - Chapter (planned): feedback control  
 - Contract: [`docs/p0-contract.md`](../../p0-contract.md)  
+
+## Simulator coordinates (Y-up)
+
+The simulator HUD and layouts use an **XZ floor with +Y up**.
+Warehouse topics keep ROS-compatible coordinates: **odom x = sim x,
+odom y = -sim z**; warehouse odom z is zero. Yaw has the same angle,
+but the odom quaternion rotates about message +Z. Commands remain
+`Twist.linear.x` and `Twist.angular.z`; a positive turn goes left.
+For example, HUD `x=4.25, z=-3` corresponds to odom `x=4.25, y=3`.
+The `x y yaw` output in the Python labs is message coordinates.
+See [coordinate frames](../../coordinate-frames.md) from the workshop root.

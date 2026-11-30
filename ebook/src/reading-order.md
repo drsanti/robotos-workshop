@@ -50,7 +50,7 @@ scripts\run.cmd wh-01
 ## 5. Hardware track (`labs/hw`)
 
 Close the sim first. Leave `scripts/start-bridge` open. Caps differ by board
-(`es3c28p` vs `ws28p`) — see [HW track](tracks/hw.md).
+(`es3c28p` vs `ws28p`) — see [HW track](generated/hw/index.md).
 
 | Labs | Focus |
 |------|--------|

@@ -57,3 +57,8 @@ flowchart LR
 | Manual | UI mode: keyboard/UI teleop owns motion |
 | Command timeout | No fresh Twist ≈ 500 ms ⇒ stop |
 | Clamp | Sim limits max speed / yaw rate |
+
+
+## Coordinate contract clarification (2026-11-16)
+
+The forward-X/yaw-Z shortcut applies to the legacy /robot/01/cmd_vel topic. It is not a universal Twist convention. New explicit profiles use separate topics and require rebuilt binaries. A frame LEFT vector means translation, not turning.

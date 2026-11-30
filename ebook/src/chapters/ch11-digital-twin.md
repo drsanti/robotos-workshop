@@ -77,4 +77,4 @@ If the twin uses different topic names than the robot, what did you build?
 
 - Warehouse WH track as 3D twin  
 - Future P3: board IMU → sim scene  
-- Theory: [`docs/theory/13-digital-twin.md`](../../theory/13-digital-twin.md)  
+- Theory: [`docs/theory/13-digital-twin.md`](../reference/repository/docs/theory/13-digital-twin.md)  

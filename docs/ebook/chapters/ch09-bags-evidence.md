@@ -87,6 +87,14 @@ Exact flags: `robotos --help` / pack `NOTES.txt`.
 | Bag / rbag | Recorded topic stream file |
 | Evidence | Artifact that supports a lab claim |
 
+## Coordinate evidence
+
+Current bags do not automatically preserve the new frame declaration/binding
+snapshots. Record the topic contract, convention, frame IDs, publisher authority
+and SDK/simulator build beside your evidence. Replay must not reinterpret old
+samples using the machine's current coordinate default. Keep graded recordings
+on the legacy workshop topics until a metadata-aware format is implemented.
+
 ## Next
 
 - WH-08 capstone rubric  

@@ -138,4 +138,4 @@ Name two tools you’d use before blaming Zenoh.
 ## Next
 
 - Chapter 13 — frames / TF  
-- Theory: [`docs/theory/11-observe-qos.md`](../../theory/11-observe-qos.md)  
+- Theory: [`docs/theory/11-observe-qos.md`](../reference/repository/docs/theory/11-observe-qos.md)  

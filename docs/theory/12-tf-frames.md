@@ -68,3 +68,8 @@ sequenceDiagram
    **A:** Nothing extra — read frame fields on odom; full TF publisher is out of pack.  
 3. You command dock using odom `x` against a map sticker — failure mode?  
    **A:** Frame mix: odom drift/origin ≠ map; need a transform (later) or operate only in one agreed frame.
+
+
+## Coordinate contract clarification (2026-11-16)
+
+The source SDK now supports scoped Frame/Convention values, frame.directions (alias dirs), node-owned metadata queries and host quantity bindings. These are separate from a physical time-aware TF lookup, which remains unimplemented. Default settings never reinterpret existing topics. Older packs lack the new APIs; use the optional explicit frame lab only with verified new builds.

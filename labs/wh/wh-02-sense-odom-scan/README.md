@@ -133,3 +133,14 @@ x=0.35 y=0.00 yaw=0.00  R=2.50 F=1.90 L=2.50
 Your script shows live numbers that match the viewport.
 
 See [CHECKLIST.md](CHECKLIST.md).
+
+## Simulator coordinates (Y-up)
+
+The simulator HUD and layouts use an **XZ floor with +Y up**.
+Warehouse topics keep ROS-compatible coordinates: **odom x = sim x,
+odom y = -sim z**; warehouse odom z is zero. Yaw has the same angle,
+but the odom quaternion rotates about message +Z. Commands remain
+`Twist.linear.x` and `Twist.angular.z`; a positive turn goes left.
+For example, HUD `x=4.25, z=-3` corresponds to odom `x=4.25, y=3`.
+The `x y yaw` output in the Python labs is message coordinates.
+See [coordinate frames](../../../docs/coordinate-frames.md) from the workshop root.

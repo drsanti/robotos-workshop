@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
   Stage ebook chapters + lab sheets into ebook/src, and write SUMMARY.md.
@@ -12,6 +12,7 @@ $SrcDir = Join-Path $EbookDir 'src'
 $ChaptersSrc = Join-Path $WorkshopRoot 'docs\ebook\chapters'
 $ChaptersDest = Join-Path $SrcDir 'chapters'
 $GenDir = Join-Path $SrcDir 'generated'
+$ReferencesDest = Join-Path $SrcDir 'reference'
 $script:MermaidFence = [string]::new([char]96, 3) # three backticks
 
 $ChapterMeta = [ordered]@{
@@ -197,6 +198,8 @@ function Repair-LabLinks {
   # Soften SETUP / theory links to repo-relative prose paths (outside ebook tree)
   $body = $body -replace '\]\(\.\./\.\./\.\./SETUP\.md\)', '](../../../../SETUP.md)'
   $body = $body -replace '\]\(\.\./\.\./SETUP\.md\)', '](../../../../SETUP.md)'
+  $body = $body.Replace('](../../../docs/coordinate-frames.md)', '](../../../reference/coordinate-frames.md)')
+  $body = $body.Replace('](../../../docs/coordinate-frame-lab.md)', '](../../../reference/coordinate-frame-lab.md)')
   return $body
 }
 
@@ -228,6 +231,9 @@ function Repair-ChapterLinks([string]$Body) {
       return "](../generated/$part/$folder/index.md)"
     }
   )
+  $body = $body.Replace('](../../coordinate-frames.md)', '](../reference/coordinate-frames.md)')
+  $body = $body.Replace('](../../coordinate-frame-lab.md)', '](../reference/coordinate-frame-lab.md)')
+  $body = $body.Replace('](../../specs/coordinate-frames.md)', '](../reference/specs/coordinate-frames.md)')
   return $body
 }
 
@@ -289,8 +295,14 @@ $ck
 }
 
 # --- reset staged trees ---
-if (Test-Path $ChaptersDest) { Remove-Item $ChaptersDest -Recurse -Force }
-if (Test-Path $GenDir) { Remove-Item $GenDir -Recurse -Force }
+$stagedRoot = [System.IO.Path]::GetFullPath($SrcDir).TrimEnd([System.IO.Path]::DirectorySeparatorChar) + [System.IO.Path]::DirectorySeparatorChar
+foreach ($target in @($ChaptersDest, $GenDir, $ReferencesDest)) {
+  $resolved = [System.IO.Path]::GetFullPath($target)
+  if (-not $resolved.StartsWith($stagedRoot, [System.StringComparison]::OrdinalIgnoreCase)) {
+    throw "Refusing to reset a path outside ebook/src: $resolved"
+  }
+  if (Test-Path -LiteralPath $resolved) { Remove-Item -LiteralPath $resolved -Recurse -Force }
+}
 New-Item -ItemType Directory -Path $ChaptersDest -Force | Out-Null
 New-Item -ItemType Directory -Path $GenDir -Force | Out-Null
 
@@ -326,6 +338,20 @@ foreach ($cf in $chapterFiles) {
   $title = if ($ChapterMeta.Contains($cf.Name)) { $ChapterMeta[$cf.Name] } else { $cf.BaseName }
   $summary.Add("- [$title](chapters/$($cf.Name))")
   $chapterCount++
+}
+$summary.Add('')
+
+# Stage portable reference pages so coordinate links work in the offline book.
+$summary.Add('# Coordinate reference')
+foreach ($entry in @(
+  @{ File = 'coordinate-frames.md'; Title = 'Coordinate conventions and package availability' },
+  @{ File = 'coordinate-frame-lab.md'; Title = 'Optional explicit frame lab' },
+  @{ File = 'specs/coordinate-frames.md'; Title = 'Frame API specification' }
+)) {
+  $source = Join-Path (Join-Path $WorkshopRoot 'docs') $entry.File
+  $body = [System.IO.File]::ReadAllText($source)
+  Write-Utf8NoBom (Join-Path $ReferencesDest $entry.File) (Protect-MermaidFences $body)
+  $summary.Add("- [$($entry.Title)](reference/$($entry.File))")
 }
 $summary.Add('')
 

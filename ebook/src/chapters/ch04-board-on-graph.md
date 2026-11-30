@@ -31,8 +31,8 @@ Do **not** set both `ROBOTOS_LISTEN` and `ROBOTOS_CONNECT` to the same endpoint 
 ### 2.2 Two board SKUs + capabilities (`caps`)
 
 This workshop supports **two** ESP32-S3 products. Firmware bins ship in-pack
-under `fw/` (students usually get a preflashed board; reflash with **esptool** —
-see `fw/README.md`):
+under [`fw/`](https://github.com/drsanti/robotos-workshop/tree/main/fw) (students usually get a preflashed board; reflash
+with **esptool** — see [`fw/README.md`](../reference/repository/fw/index.md)):
 
 | `hw_model` | Prebuilt | Typical `caps` | Has |
 |------------|----------|----------------|-----|
@@ -50,7 +50,7 @@ see `fw/README.md`):
 | `0x10` | BATT | HW-02 `board_watch` (both) |
 | `0x20` | BTN | HW-05 touch/keys (both) |
 
-Track index: [`labs/hw/README.md`](../../../labs/hw/README.md).
+Track index: [`labs/hw/README.md`](../generated/hw/index.md).
 
 ### 2.3 Read vs command
 
