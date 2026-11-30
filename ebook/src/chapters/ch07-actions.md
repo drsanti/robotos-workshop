@@ -85,4 +85,4 @@ Topic vs service vs action — one factory-floor example each.
 ## Next
 
 - MW-04 parameters  
-- Theory: [`docs/theory/09-actions.md`](../../theory/09-actions.md)  
+- Theory: [`docs/theory/09-actions.md`](../reference/repository/docs/theory/09-actions.md)  

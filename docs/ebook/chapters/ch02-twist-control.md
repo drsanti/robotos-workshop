@@ -27,6 +27,12 @@ Your script is not “calling the simulator API.” It is **publishing velocity 
 
 Other components are ignored in the P0 warehouse model. The sim **clamps** speeds (`|v| ≤ 0.5`, `|ω| ≤ 1.5` by contract) — huge numbers do not make a race car.
 
+The table describes `/robot/01/cmd_vel`, the legacy workshop topic. It is not a
+universal rule that every Twist uses X-forward/Z-yaw. A newer simulator can expose
+separate convention-specific topics after explicit startup configuration; old
+packs do not gain them by editing a file. Keep this lesson on the legacy topic.
+A frame's `LEFT` direction is a translation vector, not a turning command.
+
 ### 2.2 Control ownership
 
 | UI mode | Who moves the robot? |
@@ -129,3 +135,14 @@ Open-loop distance ≈ \(0.2 \times 5 = 1\,\mathrm{m}\) if unobstructed.
 - Lab WH-02 — sense odom/scan  
 - Chapter (planned): odometry & laser  
 - Contract: [`docs/p0-contract.md`](../../p0-contract.md)  
+
+## Simulator coordinates (Y-up)
+
+The simulator HUD and layouts use an **XZ floor with +Y up**.
+Warehouse topics keep ROS-compatible coordinates: **odom x = sim x,
+odom y = -sim z**; warehouse odom z is zero. Yaw has the same angle,
+but the odom quaternion rotates about message +Z. Commands remain
+`Twist.linear.x` and `Twist.angular.z`; a positive turn goes left.
+For example, HUD `x=4.25, z=-3` corresponds to odom `x=4.25, y=3`.
+The `x y yaw` output in the Python labs is message coordinates.
+See [coordinate frames](../../coordinate-frames.md) from the workshop root.

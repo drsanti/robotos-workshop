@@ -45,3 +45,8 @@ Defaults clamp: `|v| ≤ 0.5`, `|ω| ≤ 1.5`.
 2. Start **robotos-sim**, Warehouse → **External** → **Native** → **Connect**.  
 3. Publish `linear.x = 0.2` for ~5 s → about 1 m on odom.  
 4. Echo odom + scan while moving; front range drops near walls.
+
+
+## Coordinate contract clarification (2026-11-16)
+
+The table above specifies legacy workshop topics. The internal simulator world is Y-up/XZ; legacy odom remains XY floor/Z-yaw. Source-only startup profiles add separate Y-up topics and frame IDs; changing a default never reinterprets these legacy topics. Earlier student packs do not include those new APIs.

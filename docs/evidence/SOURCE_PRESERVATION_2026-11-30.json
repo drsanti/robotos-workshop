@@ -1,0 +1,375 @@
+{
+  "date": "2026-11-30",
+  "repository": "robotos-workshop",
+  "base": "fb5e095b00e2bebcf2ca6c484506d006ad4ecee1",
+  "scope": "Historical source preservation only; not verified release acceptance",
+  "ownerAuthorization": "User approved GitHub synchronization on 2026-11-30",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "originalSha256": "668ad86919aecbde089fd359fd09dd2b536eae6d856fd9e74246da3b3f9b567e",
+      "snapshotSha256": "8511cd198ff6829d1c77c640870f21425cf4d106b669860aa393afb88bd41ae0"
+    },
+    {
+      "path": "SETUP.md",
+      "originalSha256": "f3b8e5e08078cc820e2838c7e922db2a4b7f992f1d3f0d74a22ac99016c5f777",
+      "snapshotSha256": "f3b8e5e08078cc820e2838c7e922db2a4b7f992f1d3f0d74a22ac99016c5f777"
+    },
+    {
+      "path": "docs/MACOS-AGENT-HANDOFF.md",
+      "originalSha256": "0eb7f6cca9b2099d98f028dee011fe7f309b6a10ef4fb8623a0ba76add4ed1a6",
+      "snapshotSha256": "f6277feb46c9fdea06bf4c114b467efe640f60311707e9cbcec60552d4c9b6c0"
+    },
+    {
+      "path": "docs/coordinate-frame-lab.md",
+      "originalSha256": "cda2cee96f7dd732cf34c0b82b848d0b802c066f68233a77cf8aa19b5c325fc1",
+      "snapshotSha256": "693fe312bc78ad65527368cdd7d348225ff5f536cde1ad5292cbf2ae3ac67dde"
+    },
+    {
+      "path": "docs/coordinate-frames.md",
+      "originalSha256": "14a407ce7ffd1a6aba6a4383ab7748cd553869b6ef9766f78d76546f6d41acfa",
+      "snapshotSha256": "7905e6462f8a4896c7309d9f27040aa9a1c450330d21bf51f0ce3d8c7439a4a4"
+    },
+    {
+      "path": "docs/ebook/PUBLISHING.md",
+      "originalSha256": "68fd7bd6ebe78211e62f002a3a5c51441d417103a01a6daae73dbc08e4c4c3d4",
+      "snapshotSha256": "7e7a0f34f5bac13bb1a1cdb4a9894e61aa752136b179dcab16cd9d886bc96a01"
+    },
+    {
+      "path": "docs/ebook/README.md",
+      "originalSha256": "bcf0d9a6a4893bbb0eab5d1a291f10bfa167c58ecad999d87d084600e8035be2",
+      "snapshotSha256": "ff63e357a27b179710f0f403a23b85e08eacbaef1915af01681496d5c30dacee"
+    },
+    {
+      "path": "docs/ebook/build-epub.ps1",
+      "originalSha256": "e4fed8434ddf5131548ec0c0dc8382faa26d98e74d0f947775050bf2214f34e3",
+      "snapshotSha256": "9396bada5fa1b482f2fb49bb46ec3802c3387e057e04f25a27a37620a2b782b5"
+    },
+    {
+      "path": "docs/ebook/chapters/ch02-twist-control.md",
+      "originalSha256": "809a2a9e180e5f9fc747ba410e91865558ca06cce8486578187d31458670a7c1",
+      "snapshotSha256": "0303564b6b7a3844b3f6e9cd0a163074ae32bb8e3525a55aa979da923b820b51"
+    },
+    {
+      "path": "docs/ebook/chapters/ch03-odometry-scan.md",
+      "originalSha256": "af61406f99f353aeec0df23274e4c83781f49738436d1a0fe752e88edf132d1d",
+      "snapshotSha256": "ee03b8143dc211a886259809be72fdc82c6ec098c61d3a5d592af85005aa887b"
+    },
+    {
+      "path": "docs/ebook/chapters/ch09-bags-evidence.md",
+      "originalSha256": "8a9e3a141bb2d7e9a0f5d03c0b0990cc0192ce5778e077133df36c2d43e30dd5",
+      "snapshotSha256": "3ea887bb9c9f9ce6e22dc77ad0eb90def208ddfec3732f9a56f306a3ec3e56b8"
+    },
+    {
+      "path": "docs/ebook/chapters/ch13-tf-frames.md",
+      "originalSha256": "81de8576d9d07a9e801399ef9e711265d798a1870181bae6acb07c1d3695b900",
+      "snapshotSha256": "4a945d20a0beb03d98e5a9e675f00ba4bcede86e3f7a280edcce8338d57ac975"
+    },
+    {
+      "path": "docs/p0-contract.md",
+      "originalSha256": "68ca700743e098ad2977152c0171c7d570d79fe945c5c25f5a8460345053b7c2",
+      "snapshotSha256": "edf40d5a294c5f2d1905ce8f76170bfd8593ebe3b8ebec4adbbcfbcff294d662"
+    },
+    {
+      "path": "docs/specs/coordinate-frames.md",
+      "originalSha256": "de7b1a79d2177e65a2a06a31146aa0514104f83104d0faaa6c5257526025d06a",
+      "snapshotSha256": "dd0d9cf0cd90391db2082130576f9f7101a12f5fb83477b23811a1b1d78335ea"
+    },
+    {
+      "path": "docs/theory/02-twist-control.md",
+      "originalSha256": "66d1ec868d26d933c722ed17879fbaae57f2e2908b0244d1f88b10d0dd4f2f4f",
+      "snapshotSha256": "db9be292a8d1f74f776ee6905035f176743194036dff14a49e092f6d2d96ff6c"
+    },
+    {
+      "path": "docs/theory/03-odometry-scan.md",
+      "originalSha256": "554c894c73991aa15a44d39fe149a78002c57f0367731ac390e2e02bedb3ca39",
+      "snapshotSha256": "8cdf10556c5655874a9ea6292dbb03cd9860beab7dfc062807c34d2a84dd304b"
+    },
+    {
+      "path": "docs/theory/12-tf-frames.md",
+      "originalSha256": "29fccdb0e0fffbf2bc2b3f36185e2f5b44067e9394af5a57c646f1d7e5374fa6",
+      "snapshotSha256": "b3e8fede7b83871014f2a52e03dc4631264a5f1f31fce54d1f79c96df8177932"
+    },
+    {
+      "path": "ebook/README.md",
+      "originalSha256": "f620621740096e4bbbdf908b1d8fbde9b1ba1e7ad80f41034a1b5aacfcf74938",
+      "snapshotSha256": "c2987b0aa71e875b44f0e3aedb24aa5b3dfde1bd998fae3dff1cb9164f7994fa"
+    },
+    {
+      "path": "ebook/scripts/build.ps1",
+      "originalSha256": "9afe286e99ee0ab1b8e528776504838ced8b94cfd68dfb9833def20626dc20c7",
+      "snapshotSha256": "9dd1c93e6a68dac2d0b3e0ac777557a5ce953d39428afaebc537e0f386562a49"
+    },
+    {
+      "path": "ebook/scripts/check-mermaid.ps1",
+      "originalSha256": "640a6277509265954b8a0905d95032ceadcb45cc08e0d8b2c66b4d3f6b333905",
+      "snapshotSha256": "6ce9a3b714d2eaf1e8a623925bdf77d242c13f0adcb2a045a8022874f1b32265"
+    },
+    {
+      "path": "ebook/scripts/repair-links.py",
+      "originalSha256": "668234ce1625b57ef49371dfb6689e42668bcb4bc378a632ac80ddce8eb1b1f4",
+      "snapshotSha256": "9baf7af3f679dad2ac9d1c85ca2917bfc0f654df47707dfedfc76e17a4bf4036"
+    },
+    {
+      "path": "ebook/scripts/stage-content.ps1",
+      "originalSha256": "332845a5ffdd8e8cc5017157bc7646c57bc52763a9a50a036dea0007c4120ccb",
+      "snapshotSha256": "06f68bf1177e6196b1069ac6ce23178e33977841b38aa21ffa5541dc901287c6"
+    },
+    {
+      "path": "ebook/src/SUMMARY.md",
+      "originalSha256": "0a2b55858ab9093e62a02d4b2bc139805ff2fe5d7bfe74394401a699631cdb8d",
+      "snapshotSha256": "52edf7b66d50aa08694dfebe5924430886b39846a8aa56ad1191dcd85140c816"
+    },
+    {
+      "path": "ebook/src/chapters/ch00-setup-your-machine.md",
+      "originalSha256": "2ae2bef35242bc2ce17da26ab917a255e9acfc9af1a2035aaac8e85b6d24f58e",
+      "snapshotSha256": "c64d681eaea8ae678ae3d6ce241fc4c7cadae772209c8c5540bd908b0ca8174c"
+    },
+    {
+      "path": "ebook/src/chapters/ch01-graph-nodes-topics.md",
+      "originalSha256": "a22a6621844a3607578a47ccd44a88e2bdf1eb647a21866a6fb60092427189bb",
+      "snapshotSha256": "c6a93186a88720bfc2b169631fe2c277a889cc14fef0e198b79ca26208a48d9c"
+    },
+    {
+      "path": "ebook/src/chapters/ch02-twist-control.md",
+      "originalSha256": "9c72f8a21ad0846f3725e62795f6cc5941b8026957c6cfb659263c674099cb87",
+      "snapshotSha256": "429847fb61a13e4d2c0a3ea107091a15492c76051395a283b0f129d72b34035d"
+    },
+    {
+      "path": "ebook/src/chapters/ch03-odometry-scan.md",
+      "originalSha256": "727a945a00a4efdde31177f21e03ad4188db8e6d527583fb5f7f13a7846bcc9f",
+      "snapshotSha256": "2d7f548234da7acdfd3286b0e246a8c62a29e8257802f73ae25c54577d0895c5"
+    },
+    {
+      "path": "ebook/src/chapters/ch04-board-on-graph.md",
+      "originalSha256": "33d9908f814bab3eac92fcdb78399ab2c1b619a161726a66917d42529297eab0",
+      "snapshotSha256": "fd8320a4ddae15735f87a29e41c89daed1f20b3761ea72f582f3b83554f67d3c"
+    },
+    {
+      "path": "ebook/src/chapters/ch06-services.md",
+      "originalSha256": "2bc407ebd98ca3ca10c4c1ca3a7a19db74be0afb8d518dcb8106e7c5d422e8c5",
+      "snapshotSha256": "085d90717330848778803ff7ab2a4c336011b0619578fc008e5c2ac14d5a7284"
+    },
+    {
+      "path": "ebook/src/chapters/ch07-actions.md",
+      "originalSha256": "c0d2fd7f3d927d5abda8ff9c735a352e2d93a7aeb2bad18b1536026722eaa989",
+      "snapshotSha256": "3da85c078aed6150ad5221468a694bca0eacb30c1f0f872e72859f2cb0a7615a"
+    },
+    {
+      "path": "ebook/src/chapters/ch09-bags-evidence.md",
+      "originalSha256": "98a417c30409b010511c5616411772a6181dd2957c8ef32cb0c5d5d211b8e716",
+      "snapshotSha256": "736b57d512c12ff11a0ac192a817162450fdb99dda3f1ea619e7ba7f012e3957"
+    },
+    {
+      "path": "ebook/src/chapters/ch10-params-lifecycle.md",
+      "originalSha256": "2858c02795378f1356416e94ffa54014a127d9006ca353066a99e4bc9795c1fd",
+      "snapshotSha256": "19bfc13e65d77230fc126db1ef3895f877c8ad847543bc13b479e5d671407ca7"
+    },
+    {
+      "path": "ebook/src/chapters/ch11-digital-twin.md",
+      "originalSha256": "e9fda99b3bdb6131426a8d1d7b7df5add5005d3227d422c7ea1a152064db8286",
+      "snapshotSha256": "e97208f794a8af9511df8078164f38ef3aeb73045e81ff24e884a0ee627d4d40"
+    },
+    {
+      "path": "ebook/src/chapters/ch12-observe-qos.md",
+      "originalSha256": "b1ced90602c364e0560793b33dc5e718580ebff5cd887bb5eb969193714f6eba",
+      "snapshotSha256": "1fe74a926483d88e1d7fee5ec554848d900fa94bbb8fab0cb98c81170af1534b"
+    },
+    {
+      "path": "ebook/src/chapters/ch13-tf-frames.md",
+      "originalSha256": "5e422b0871872975eb7805d1d5d87f61261f5044c758e417cffca608289b03e3",
+      "snapshotSha256": "cc02ec55e0254be7b8b281a49872e0acf7e7413185d22bd463c149eaf308db0e"
+    },
+    {
+      "path": "ebook/src/introduction.md",
+      "originalSha256": "0e7a3e2162fce17bef3343ab5cddaa88d3d5b3fd940593e1da69535e506a0893",
+      "snapshotSha256": "b5e3930f740fb34c221fc0681a70adda603622317ad1daab0fdb8112dcc5f24e"
+    },
+    {
+      "path": "ebook/src/reading-order.md",
+      "originalSha256": "d487090be558201e8bf887b53da61958b2464f00bf0c200f4cce040d6115075f",
+      "snapshotSha256": "10c24a00cd8d4455d3f5b8deba9585cad92bde3df952d0a3195cfade0b1d736c"
+    },
+    {
+      "path": "labs/common/odom.py",
+      "originalSha256": "2396208edc42c179d2d1c10f5a0e8bd392e3bd0d0c2cfffb3a96332f0165d302",
+      "snapshotSha256": "2396208edc42c179d2d1c10f5a0e8bd392e3bd0d0c2cfffb3a96332f0165d302"
+    },
+    {
+      "path": "labs/wh/wh-01-drive-twist/README.md",
+      "originalSha256": "d8d0accb5b987df5c1d15c6ecb9a71573139052c524600704add3dc6c814ca72",
+      "snapshotSha256": "d8d0accb5b987df5c1d15c6ecb9a71573139052c524600704add3dc6c814ca72"
+    },
+    {
+      "path": "labs/wh/wh-02-sense-odom-scan/README.md",
+      "originalSha256": "5a28f5a70661e9857ae8c8f61b434c4e107e67ed99d610d434cf26ef918e7e10",
+      "snapshotSha256": "5a28f5a70661e9857ae8c8f61b434c4e107e67ed99d610d434cf26ef918e7e10"
+    },
+    {
+      "path": "labs/wh/wh-04-square-path/README.md",
+      "originalSha256": "5ec56a510fb43a7e384357915511e90dd3e1d0791767d0116909d6a6985ca930",
+      "snapshotSha256": "5ec56a510fb43a7e384357915511e90dd3e1d0791767d0116909d6a6985ca930"
+    },
+    {
+      "path": "packs/SMOKE.md",
+      "originalSha256": "dcece2e5e45b3780f8b8da9a3fe147d2101ef25e76bd89aba2cd5e2747c3b226",
+      "snapshotSha256": "dcece2e5e45b3780f8b8da9a3fe147d2101ef25e76bd89aba2cd5e2747c3b226"
+    },
+    {
+      "path": "packs/Y-UP-20261115.json",
+      "originalSha256": "5108226ad959950016fa52e02e6b907980899a255d8dde396f376763b9ab3358",
+      "snapshotSha256": "5108226ad959950016fa52e02e6b907980899a255d8dde396f376763b9ab3358"
+    }
+  ],
+  "excludedGeneratedOrBinary": [
+    "code/robotos-0.3.0-py3-none-win_amd64.whl",
+    "code/robotos-sim-v0.1.0-macos-arm64/README.txt",
+    "code/robotos-sim-v0.1.0-windows-x64/README.txt",
+    "code/robotos-sim-v0.1.0-windows-x64/installers/robotos-sim_0.1.0_x64-setup.exe",
+    "code/robotos-sim-v0.1.0-windows-x64/installers/robotos-sim_0.1.0_x64_en-US.msi",
+    "code/robotos-sim-v0.1.0-windows-x64/robotos-sim.exe",
+    "code/robotos-v0.3.0-windows-x64/bin/robotos.exe",
+    "code/robotos-v0.3.0-windows-x64/bin/workshop-host.exe",
+    "code/robotos-v0.3.0-windows-x64/docs/adr/0028-simulator-coordinate-compatibility.md",
+    "code/robotos-v0.3.0-windows-x64/docs/coordinate-frames.md",
+    "code/robotos-v0.3.0-windows-x64/lib/robotos_ffi.dll",
+    "ebook/book/404.html",
+    "ebook/book/chapters/ch00-setup-your-machine.html",
+    "ebook/book/chapters/ch01-graph-nodes-topics.html",
+    "ebook/book/chapters/ch02-twist-control.html",
+    "ebook/book/chapters/ch03-odometry-scan.html",
+    "ebook/book/chapters/ch04-board-on-graph.html",
+    "ebook/book/chapters/ch05-feedback-control.html",
+    "ebook/book/chapters/ch06-services.html",
+    "ebook/book/chapters/ch07-actions.html",
+    "ebook/book/chapters/ch08-wall-follow-fsm.html",
+    "ebook/book/chapters/ch09-bags-evidence.html",
+    "ebook/book/chapters/ch10-params-lifecycle.html",
+    "ebook/book/chapters/ch11-digital-twin.html",
+    "ebook/book/chapters/ch12-observe-qos.html",
+    "ebook/book/chapters/ch13-tf-frames.html",
+    "ebook/book/generated/common/index.html",
+    "ebook/book/generated/hw/hw-00-board-connect/index.html",
+    "ebook/book/generated/hw/hw-01-caps-probe/index.html",
+    "ebook/book/generated/hw/hw-02-read-sensors/index.html",
+    "ebook/book/generated/hw/hw-03-command-actuators/index.html",
+    "ebook/book/generated/hw/hw-04-board-params/index.html",
+    "ebook/book/generated/hw/hw-05-input-events/index.html",
+    "ebook/book/generated/hw/hw-06-record-board/index.html",
+    "ebook/book/generated/hw/hw-07-sense-actuate/index.html",
+    "ebook/book/generated/hw/index.html",
+    "ebook/book/generated/labs-index.html",
+    "ebook/book/generated/link-report.json",
+    "ebook/book/generated/manifest.json",
+    "ebook/book/generated/mw/mw-00-getting-started/index.html",
+    "ebook/book/generated/mw/mw-01-pub-sub/index.html",
+    "ebook/book/generated/mw/mw-02-services/index.html",
+    "ebook/book/generated/mw/mw-03-actions/index.html",
+    "ebook/book/generated/mw/mw-04-parameters/index.html",
+    "ebook/book/generated/mw/mw-05-record-replay/index.html",
+    "ebook/book/generated/mw/mw-06-mini-twin/index.html",
+    "ebook/book/generated/wh/wh-00-hello-graph/index.html",
+    "ebook/book/generated/wh/wh-01-drive-twist/index.html",
+    "ebook/book/generated/wh/wh-02-sense-odom-scan/index.html",
+    "ebook/book/generated/wh/wh-03-avoid-front/index.html",
+    "ebook/book/generated/wh/wh-04-square-path/index.html",
+    "ebook/book/generated/wh/wh-05-wall-follow/index.html",
+    "ebook/book/generated/wh/wh-06-state-machine/index.html",
+    "ebook/book/generated/wh/wh-07-record-bag/index.html",
+    "ebook/book/generated/wh/wh-08-capstone/index.html",
+    "ebook/book/index.html",
+    "ebook/book/introduction.html",
+    "ebook/book/print.html",
+    "ebook/book/reading-order.html",
+    "ebook/book/reference/coordinate-frame-lab.html",
+    "ebook/book/reference/coordinate-frames.html",
+    "ebook/book/reference/repository/SETUP.html",
+    "ebook/book/reference/repository/docs/lab-outline.html",
+    "ebook/book/reference/repository/docs/p0-contract.html",
+    "ebook/book/reference/repository/docs/theory/01-graph-topics.html",
+    "ebook/book/reference/repository/docs/theory/02-twist-control.html",
+    "ebook/book/reference/repository/docs/theory/03-odometry-scan.html",
+    "ebook/book/reference/repository/docs/theory/04-feedback-control.html",
+    "ebook/book/reference/repository/docs/theory/05-wall-follow-fsm.html",
+    "ebook/book/reference/repository/docs/theory/06-bags-evidence.html",
+    "ebook/book/reference/repository/docs/theory/07-messages-schema.html",
+    "ebook/book/reference/repository/docs/theory/08-services.html",
+    "ebook/book/reference/repository/docs/theory/09-actions.html",
+    "ebook/book/reference/repository/docs/theory/10-params-lifecycle.html",
+    "ebook/book/reference/repository/docs/theory/11-observe-qos.html",
+    "ebook/book/reference/repository/docs/theory/12-tf-frames.html",
+    "ebook/book/reference/repository/docs/theory/13-digital-twin.html",
+    "ebook/book/reference/repository/docs/theory/14-board-on-graph.html",
+    "ebook/book/reference/repository/fw/index.html",
+    "ebook/book/reference/repository/labs/wh/wh-01-drive-twist/starter/index.html",
+    "ebook/book/reference/specs/coordinate-frames.html",
+    "ebook/book/searcher-09f2665d.js",
+    "ebook/book/searchindex-0af9145c.js",
+    "ebook/book/searchindex-34999ef7.js",
+    "ebook/book/toc-b74680cb.js",
+    "ebook/book/toc-d02ad687.js",
+    "ebook/book/toc.html",
+    "ebook/book/tracks/mw.html",
+    "ebook/book/tracks/wh.html",
+    "ebook/src/generated/hw/hw-00-board-connect/index.md",
+    "ebook/src/generated/hw/hw-01-caps-probe/index.md",
+    "ebook/src/generated/hw/hw-02-read-sensors/index.md",
+    "ebook/src/generated/hw/hw-03-command-actuators/index.md",
+    "ebook/src/generated/hw/hw-04-board-params/index.md",
+    "ebook/src/generated/hw/hw-05-input-events/index.md",
+    "ebook/src/generated/hw/hw-06-record-board/index.md",
+    "ebook/src/generated/hw/hw-07-sense-actuate/index.md",
+    "ebook/src/generated/hw/index.md",
+    "ebook/src/generated/labs-index.md",
+    "ebook/src/generated/link-report.json",
+    "ebook/src/generated/manifest.json",
+    "ebook/src/generated/mw/mw-00-getting-started/index.md",
+    "ebook/src/generated/mw/mw-01-pub-sub/index.md",
+    "ebook/src/generated/mw/mw-02-services/index.md",
+    "ebook/src/generated/mw/mw-03-actions/index.md",
+    "ebook/src/generated/mw/mw-04-parameters/index.md",
+    "ebook/src/generated/mw/mw-05-record-replay/index.md",
+    "ebook/src/generated/mw/mw-06-mini-twin/index.md",
+    "ebook/src/generated/wh/wh-00-hello-graph/index.md",
+    "ebook/src/generated/wh/wh-01-drive-twist/index.md",
+    "ebook/src/generated/wh/wh-02-sense-odom-scan/index.md",
+    "ebook/src/generated/wh/wh-03-avoid-front/index.md",
+    "ebook/src/generated/wh/wh-04-square-path/index.md",
+    "ebook/src/generated/wh/wh-05-wall-follow/index.md",
+    "ebook/src/generated/wh/wh-06-state-machine/index.md",
+    "ebook/src/generated/wh/wh-07-record-bag/index.md",
+    "ebook/src/generated/wh/wh-08-capstone/index.md",
+    "ebook/src/reference/coordinate-frame-lab.md",
+    "ebook/src/reference/coordinate-frames.md",
+    "ebook/src/reference/repository/SETUP.md",
+    "ebook/src/reference/repository/docs/lab-outline.md",
+    "ebook/src/reference/repository/docs/p0-contract.md",
+    "ebook/src/reference/repository/docs/theory/01-graph-topics.md",
+    "ebook/src/reference/repository/docs/theory/02-twist-control.md",
+    "ebook/src/reference/repository/docs/theory/03-odometry-scan.md",
+    "ebook/src/reference/repository/docs/theory/04-feedback-control.md",
+    "ebook/src/reference/repository/docs/theory/05-wall-follow-fsm.md",
+    "ebook/src/reference/repository/docs/theory/06-bags-evidence.md",
+    "ebook/src/reference/repository/docs/theory/07-messages-schema.md",
+    "ebook/src/reference/repository/docs/theory/08-services.md",
+    "ebook/src/reference/repository/docs/theory/09-actions.md",
+    "ebook/src/reference/repository/docs/theory/10-params-lifecycle.md",
+    "ebook/src/reference/repository/docs/theory/11-observe-qos.md",
+    "ebook/src/reference/repository/docs/theory/12-tf-frames.md",
+    "ebook/src/reference/repository/docs/theory/13-digital-twin.md",
+    "ebook/src/reference/repository/docs/theory/14-board-on-graph.md",
+    "ebook/src/reference/repository/fw/index.md",
+    "ebook/src/reference/repository/labs/wh/wh-01-drive-twist/starter/index.md",
+    "ebook/src/reference/specs/coordinate-frames.md",
+    "online-docs/AGENTS.md",
+    "online-docs/assets/index-BCFSBtmL.js",
+    "online-docs/assets/index-BCT0QqlW.js",
+    "online-docs/assets/index-C85InBpa.css",
+    "online-docs/assets/index-a_yVHU38.css",
+    "online-docs/index.html",
+    "online-docs/version.json"
+  ],
+  "checks": "Source hashes and LF normalization only; fresh runtime/native/Mac checks pending",
+  "noHardwareOperations": true,
+  "noCiChanges": true
+}

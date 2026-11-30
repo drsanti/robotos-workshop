@@ -63,3 +63,8 @@ flowchart LR
 | LaserScan | Range array message (here: 3 beams) |
 | `range_max` | Contract max useful range — don’t invent infinity |
 | Frame | Named coordinate system (`odom`, not “Earth”) |
+
+
+## Coordinate contract clarification (2026-11-16)
+
+Read parent frame_id=odom and child_frame_id=base_link: pose is child-in-parent; Twist is expressed in the child. The legacy message stays Z-up while the viewport is Y-up. Do not change the yaw formula or LaserScan sample interpretation because the renderer uses a different up axis.

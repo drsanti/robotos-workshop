@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
   Build student EPUB from docs/ebook/chapters (optional mermaid-filter).
@@ -48,5 +48,50 @@ $meta = @(
   "--toc", "--toc-depth=2"
 )
 
-& pandoc @chapters @filterArgs @meta -o $OutFile
+# Include coordinate references and use explicit internal anchors for a portable EPUB.
+$inputs = @($chapters | ForEach-Object { @{ Path = $_; Anchor = [IO.Path]::GetFileNameWithoutExtension($_) } })
+$inputs += @(
+  @{ Path = (Join-Path $Root 'docs\coordinate-frames.md'); Anchor = 'coordinate-frames' },
+  @{ Path = (Join-Path $Root 'docs\coordinate-frame-lab.md'); Anchor = 'coordinate-frame-lab' },
+  @{ Path = (Join-Path $Root 'docs\specs\coordinate-frames.md'); Anchor = 'coordinate-frame-specification' }
+)
+$anchors = @{}
+foreach ($entry in $inputs) { $anchors[[IO.Path]::GetFullPath($entry.Path).ToLowerInvariant()] = $entry.Anchor }
+$stageDir = Join-Path ([IO.Path]::GetTempPath()) ('robotos-epub-' + [guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $stageDir | Out-Null
+$staged = @()
+try {
+  foreach ($entry in $inputs) {
+    $source = [IO.Path]::GetFullPath($entry.Path)
+    $body = [IO.File]::ReadAllText($source)
+    $heading = [regex]::new('(?m)^# (.+)$')
+    $body = $heading.Replace($body, { param($m) $m.Value.TrimEnd() + ' {#' + $entry.Anchor + '}' }, 1)
+    $body = [regex]::Replace($body, '(?<!!)(\[[^\]\r\n]+\])\(([^\s)]+)\)', {
+      param($m)
+      $href = $m.Groups[2].Value
+      if ($href -match '^(?:[a-zA-Z][a-zA-Z0-9+.-]*:|#|//)') { return $m.Value }
+      $parts = $href.Split('#', 2)
+      $path = [IO.Path]::GetFullPath((Join-Path (Split-Path $source -Parent) ([uri]::UnescapeDataString($parts[0]))))
+      $key = $path.ToLowerInvariant()
+      if ($anchors.ContainsKey($key)) { return $m.Groups[1].Value + '(#' + $anchors[$key] + ')' }
+      # Companion lab/code pages are external links; their source is not embedded in this EPUB.
+      $prefix = [IO.Path]::GetFullPath($Root).TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
+      if ((Test-Path -LiteralPath $path) -and $path.StartsWith($prefix, [StringComparison]::OrdinalIgnoreCase)) {
+        $rel = $path.Substring($prefix.Length).Replace('\', '/')
+        $suffix = if ($parts.Length -eq 2) { '#' + $parts[1] } else { '' }
+        return $m.Groups[1].Value + '(https://github.com/drsanti/robotos-workshop/blob/main/' + $rel + $suffix + ')'
+      }
+      return $m.Value
+    })
+    $dest = Join-Path $stageDir ($entry.Anchor + '.md')
+    [IO.File]::WriteAllText($dest, $body, [Text.UTF8Encoding]::new($false))
+    $staged += $dest
+  }
+  & pandoc @staged @filterArgs @meta -o $OutFile
+  if ($LASTEXITCODE -ne 0) { throw "pandoc failed: $LASTEXITCODE" }
+}
+finally {
+  foreach ($file in $staged) { Remove-Item -LiteralPath $file -Force }
+  Remove-Item -LiteralPath $stageDir
+}
 Write-Host "Wrote $OutFile"

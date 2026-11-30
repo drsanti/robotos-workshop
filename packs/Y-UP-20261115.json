@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-15",
+  "scope": "Local Windows Y-up staging; not committed or published",
+  "sources": {
+    "robotos": "4019352f8a3ea3111fa40d890f0b9c96608a6a71",
+    "robotos-sim": "4a7c475f3bbf253721f1275852868d6b9bbb8e7a",
+    "robotos-workshop": "d4e4ec15e61320f28077d7196d50aa90ac506a53",
+    "robotos-workshop-tools": "05a9fb914db053338e84bf6327c0afe1c2f856a2"
+  },
+  "sha256": {
+    "code/robotos-sim-v0.1.0-windows-x64/robotos-sim.exe": "83e1580b29f8f7bb2863be9ecb276553b05772338b916f26f8d50eb79c6f7a5c",
+    "code/robotos-sim-v0.1.0-windows-x64/installers/robotos-sim_0.1.0_x64_en-US.msi": "5b52cf6e317ca12411460fab0d072b55e474b94a0c8a1bfc2c298ae8e25ee251",
+    "code/robotos-sim-v0.1.0-windows-x64/installers/robotos-sim_0.1.0_x64-setup.exe": "09d147829800106dc29ea133df7591086f9c85f35d26dc5720b0b29687d69349",
+    "code/robotos-v0.3.0-windows-x64/bin/robotos.exe": "67fe0e2bc9301d8e6351f62c6ca34b5ff4d25f2664eb28a83e907570006415c9",
+    "code/robotos-v0.3.0-windows-x64/bin/workshop-host.exe": "00e93c610c713f332e2428e4e00f2c09029942a532965c4eaaa53f9d52d4a9ac",
+    "code/robotos-v0.3.0-windows-x64/lib/robotos_ffi.dll": "3afa657b852f1f8d7f79b90d689217a201b679ddff4c7b8c3aea95ec91c7a2d2",
+    "code/robotos-0.3.0-py3-none-win_amd64.whl": "f72ca1fd62c05569d46a8efcd60ebd56fe8136bbea166f23833725322643a1c2"
+  }
+}

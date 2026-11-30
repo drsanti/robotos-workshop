@@ -1,4 +1,4 @@
-"""Odometry pose helpers."""
+"""ROS-wire odometry helpers; sim Y-up floor z maps to odom y = -z."""
 
 from __future__ import annotations
 

@@ -1,6 +1,8 @@
 # Publishing the student ebook
 
-Source of truth: `docs/ebook/chapters/ch*.md` + lab sheets under `labs/`.  
+Source of truth: `docs/ebook/chapters/ch*.md` + lab sheets under `labs/`;
+coordinate appendices come from `docs/coordinate-frames.md`,
+`docs/coordinate-frame-lab.md` and `docs/specs/coordinate-frames.md`.  
 Style: [`STYLE.md`](STYLE.md). Status table: [`README.md`](README.md).
 
 ## Suggested reading order (TOC)
@@ -32,7 +34,8 @@ From `robotos-workshop/`:
 # Helper (PowerShell) — tries Mermaid filter if installed:
 ./docs/ebook/build-epub.ps1
 
-# Or raw pandoc (GitHub-style Mermaid may appear as code fences in EPUB):
+# Chapters-only fallback: omits the portable coordinate appendices/link repair.
+# Prefer the helper above for the student EPUB. Raw pandoc (Mermaid may appear as code):
 pandoc docs/ebook/chapters/ch*.md \
   -o drops/robotos-workshop-ebook.epub \
   --metadata title="robotos Workshop" \
@@ -77,3 +80,32 @@ Requires a LaTeX engine or `weasyprint`/`wkhtmltopdf` depending on pandoc args.
 1. Persona re-review (Maya / Kenji / Aisha) on Ch.0 + SETUP + WH-01 / HW-01 after `labs.common` changes.  
 2. Fix blockers in `docs/ebook/reviews/`.  
 3. Rebuild student zip via `packs/assemble.ps1` so NOTES/lab paths match.  
+
+
+## Coordinate documentation audit (2026-11-16)
+
+Both HTML and EPUB builds now include the shared coordinate guide, optional lab
+and full API specification. The HTML staging script rewrites chapter/lab links to
+these local reference pages. The EPUB helper assigns explicit chapter/reference
+anchors, includes all three appendices, and sends companion lab/code links to the
+public source repository. Editing a Markdown chapter alone does not update either
+format; rebuild both and check archive links/content. New API examples remain
+clearly separated from the older installed student-pack capabilities.
+
+
+HTML builds also stage linked setup/theory/starter pages (19 supporting pages in
+the audit), replace checklist links with their included appendices and account
+for mdbook's README-to-index naming. Python 3.10+ is required for this link pass.
+The final HTML check found zero missing local link targets, down from 151. A
+pre-build Mermaid check inspects source only; the post-build check inspects the
+new output, so a stale old book cannot block its own repair.
+
+
+## Continuing this work on a Mac
+
+Before regenerating/releasing the new feature on macOS, read the maintainer
+[Mac agent handoff](../MACOS-AGENT-HANDOFF.md). The source work is uncommitted:
+recover the private transfer manifest first; git pull alone is insufficient.
+Use native Apple Silicon SDK/simulator builds, re-sign copied dylibs, and record
+new live profile/legacy lesson smoke. Existing ebook builds are not proof that
+an installed Mac binary supports the new APIs. No auto-publish is authorized.

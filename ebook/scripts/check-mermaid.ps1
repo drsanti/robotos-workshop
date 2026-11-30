@@ -1,9 +1,11 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
   Fail if Mermaid fences would bomb in Mermaid 11 (esp. sequence ';' labels).
   Optionally mermaid.parse sequenceDiagrams when %TEMP%\mmdparse has mermaid installed.
 #>
+param([switch] $SourceOnly)
+
 $ErrorActionPreference = 'Stop'
 $EbookDir = Split-Path $PSScriptRoot -Parent
 $WorkshopRoot = Split-Path $EbookDir -Parent
@@ -117,7 +119,7 @@ else {
 }
 
 $bookDir = Join-Path $EbookDir 'book'
-if (Test-Path $bookDir) {
+if (-not $SourceOnly -and (Test-Path $bookDir)) {
   $dashPages = 0
   Get-ChildItem $bookDir -Recurse -Filter '*.html' | ForEach-Object {
     $t = [System.IO.File]::ReadAllText($_.FullName)

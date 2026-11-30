@@ -19,6 +19,11 @@
 - [Ch.12 — Observe, debug & QoS](chapters/ch12-observe-qos.md)
 - [Ch.13 — Frames & TF](chapters/ch13-tf-frames.md)
 
+# Coordinate reference
+- [Coordinate conventions and package availability](reference/coordinate-frames.md)
+- [Optional explicit frame lab](reference/coordinate-frame-lab.md)
+- [Frame API specification](reference/specs/coordinate-frames.md)
+
 # Labs
 - [Labs overview](generated/labs-index.md)
 - [Shared helpers (`labs.common`)](generated/common/index.md)
@@ -56,3 +61,24 @@
   - [hw-06-record-board](generated/hw/hw-06-record-board/index.md)
   - [hw-07-sense-actuate](generated/hw/hw-07-sense-actuate/index.md)
 
+
+# Further reading
+- [SETUP — student machine](reference/repository/SETUP.md)
+- [P0 Warehouse — topic contract](reference/repository/docs/p0-contract.md)
+- [Theory — Graph, nodes, topics](reference/repository/docs/theory/01-graph-topics.md)
+- [Prebuilt firmware (`fw/`)](reference/repository/fw/index.md)
+- [Theory — Services (request / reply)](reference/repository/docs/theory/08-services.md)
+- [Theory — Actions (long-running goals)](reference/repository/docs/theory/09-actions.md)
+- [Theory — Bags & evidence](reference/repository/docs/theory/06-bags-evidence.md)
+- [Theory — Parameters & lifecycle](reference/repository/docs/theory/10-params-lifecycle.md)
+- [Theory — Digital twin on the middleware](reference/repository/docs/theory/13-digital-twin.md)
+- [Theory — Observe, debug & QoS](reference/repository/docs/theory/11-observe-qos.md)
+- [Theory — TF / frames (concept)](reference/repository/docs/theory/12-tf-frames.md)
+- [Curriculum — content map (theory + practice)](reference/repository/docs/lab-outline.md)
+- [Theory — ESP32-S3 board on the graph](reference/repository/docs/theory/14-board-on-graph.md)
+- [Theory — Messages & schema](reference/repository/docs/theory/07-messages-schema.md)
+- [Theory — Twist & control ownership](reference/repository/docs/theory/02-twist-control.md)
+- [Starter — drive forward](reference/repository/labs/wh/wh-01-drive-twist/starter/index.md)
+- [Theory — Odometry & scan](reference/repository/docs/theory/03-odometry-scan.md)
+- [Theory — Feedback vs open loop](reference/repository/docs/theory/04-feedback-control.md)
+- [Theory — Wall follow & state machines](reference/repository/docs/theory/05-wall-follow-fsm.md)

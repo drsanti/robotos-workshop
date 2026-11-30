@@ -441,6 +441,6 @@ done — 100 cmds + zero
 
 ## Next
 
-- Fast checklist twin of this chapter: [`SETUP.md`](../../../SETUP.md)  
+- Fast checklist twin of this chapter: [`SETUP.md`](../reference/repository/SETUP.md)  
 - Chapter 1 — Graph, nodes, topics  
 - Lab [`wh-00-hello-graph`](../generated/wh/wh-00-hello-graph/index.md)  

@@ -91,4 +91,4 @@ Difference between a param and a topic of “config messages”?
 ## Next
 
 - MW-06 twin · Chapter 11  
-- Theory: [`docs/theory/10-params-lifecycle.md`](../../theory/10-params-lifecycle.md)  
+- Theory: [`docs/theory/10-params-lifecycle.md`](../reference/repository/docs/theory/10-params-lifecycle.md)  
